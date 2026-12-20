@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "saved_at": "2026-12-17T13:55:48.608649+00:00",
+  "game_data": {
+    "selected_class": "warrior",
+    "player_name": "Kim",
+    "level": 4,
+    "lives": 0,
+    "completed_chapters": [
+      1,
+      2,
+      3
+    ],
+    "battle_history": [
+      {
+        "chapter": 1,
+        "title": "VICTORY",
+        "rounds": 4,
+        "seconds": 20
+      },
+      {
+        "chapter": 2,
+        "title": "VICTORY",
+        "rounds": 24,
+        "seconds": 104
+      },
+      {
+        "chapter": 3,
+        "title": "VICTORY",
+        "rounds": 3,
+        "seconds": 20
+      },
+      {
+        "chapter": 4,
+        "title": "DEFEAT",
+        "rounds": 15,
+        "seconds": 56
+      }
+    ],
+    "active_chapter": 4,
+    "gold": 650,
+    "equipment_inventory": {
+      "magic_ring": 1
+    }
+  },
+  "player_team": [
+    {
+      "name": "Kim",
+      "class_type": "warrior",
+      "level": 4,
+      "xp": 110
+    }
+  ]
+}

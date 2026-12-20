@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "saved_at": "2026-12-18T14:22:20.306125+00:00",
+  "game_data": {
+    "selected_class": "warrior",
+    "player_name": "Kim",
+    "level": 10,
+    "lives": 2,
+    "completed_chapters": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "battle_history": [
+      {
+        "chapter": 1,
+        "title": "VICTORY",
+        "rounds": 2,
+        "seconds": 7
+      },
+      {
+        "chapter": 2,
+        "title": "VICTORY",
+        "rounds": 3,
+        "seconds": 11
+      },
+      {
+        "chapter": 3,
+        "title": "VICTORY",
+        "rounds": 3,
+        "seconds": 8
+      },
+      {
+        "chapter": 4,
+        "title": "VICTORY",
+        "rounds": 6,
+        "seconds": 15
+      },
+      {
+        "chapter": 5,
+        "title": "VICTORY",
+        "rounds": 7,
+        "seconds": 23
+      },
+      {
+        "chapter": 5,
+        "title": "VICTORY",
+        "rounds": 7,
+        "seconds": 25
+      },
+      {
+        "chapter": 5,
+        "title": "VICTORY",
+        "rounds": 6,
+        "seconds": 31
+      }
+    ],
+    "active_chapter": 5,
+    "gold": 4850,
+    "equipment_inventory": {
+      "steel_sword": 1,
+      "knight_armor": 1,
+      "magic_ring": 1,
+      "shadow_king_blade": 1
+    },
+    "achievements": [
+      "Kingdom Savior",
+      "Legendary Victory"
+    ],
+    "ending_pending": true
+  },
+  "player_team": [
+    {
+      "name": "Kim",
+      "class_type": "warrior",
+      "level": 10,
+      "xp": 10,
+      "equipment": {
+        "weapon": "steel_sword",
+        "armor": "knight_armor",
+        "accessory": "magic_ring"
+      }
+    }
+  ]
+}

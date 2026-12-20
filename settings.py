@@ -26,3 +26,14 @@ ENEMY_DIR = ASSETS_DIR / "enemies"
 EFFECT_DIR = ASSETS_DIR / "effects"
 SOUND_DIR = ASSETS_DIR / "sounds"
 FONT_DIR = ASSETS_DIR / "fonts"
+
+# Audio directories
+
+AUDIO_DIR = ASSETS_DIR / "audio"
+MUSIC_DIR = AUDIO_DIR / "music"
+SFX_DIR = AUDIO_DIR / "sfx"
+
+# Default audio volume
+
+MUSIC_VOLUME = 0.35
+SFX_VOLUME = 0.60
